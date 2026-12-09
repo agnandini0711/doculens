@@ -1,0 +1,418 @@
+[
+  {
+    "id": "Q01",
+    "category": "keyword",
+    "question": "What is the total amount on invoice INV-2026-104?",
+    "expected_doc": "invoice_acme_2026_104.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "28,000",
+      "INV-2026-104"
+    ]
+  },
+  {
+    "id": "Q02",
+    "category": "keyword",
+    "question": "Which security certification did Meridian Enterprise maintain alongside ISO 27001?",
+    "expected_doc": "report_annual_finops_2026.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "SOC 2 Type II"
+    ]
+  },
+  {
+    "id": "Q03",
+    "category": "keyword",
+    "question": "What is the stated Total Due on INV-2026-209?",
+    "expected_doc": "invoice_vertex_2026_209.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "21,000",
+      "INV-2026-209"
+    ]
+  },
+  {
+    "id": "Q04",
+    "category": "keyword",
+    "question": "What encryption standards are required for data at rest and in transit under Acme Cloud contract?",
+    "expected_doc": "contract_acme_cloud.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "AES-256",
+      "TLS 1.3"
+    ]
+  },
+  {
+    "id": "Q05",
+    "category": "keyword",
+    "question": "What ISO workplace safety standard must Vertex technicians follow?",
+    "expected_doc": "contract_vertex_facilities.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "ISO 45001"
+    ]
+  },
+  {
+    "id": "Q06",
+    "category": "keyword",
+    "question": "How much was charged for Certified Paper Shredding on INV-2026-311?",
+    "expected_doc": "invoice_zenith_2026_311_scanned.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "1,500"
+    ]
+  },
+  {
+    "id": "Q07",
+    "category": "keyword",
+    "question": "What was Meridian Enterprise revenue in Q4 FY2026?",
+    "expected_doc": "report_annual_finops_2026.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "39,200,000"
+    ]
+  },
+  {
+    "id": "Q08",
+    "category": "keyword",
+    "question": "What was the actual spend and utilisation rate for Healthcare in FY2025-26?",
+    "expected_doc": "report_fy26_capital_expenditure.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "10,800,000",
+      "90.0%"
+    ]
+  },
+  {
+    "id": "Q09",
+    "category": "keyword",
+    "question": "What is the late payment interest rate charged by Acme Cloud Systems?",
+    "expected_doc": "contract_acme_cloud.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "1.5%"
+    ]
+  },
+  {
+    "id": "Q10",
+    "category": "keyword",
+    "question": "How much was billed for Vector Database & Search Index Storage on INV-2026-104?",
+    "expected_doc": "invoice_acme_2026_104.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "4,200"
+    ]
+  },
+  {
+    "id": "Q11",
+    "category": "semantic",
+    "question": "How far in advance must we send a letter to cancel our cloud hosting contract early?",
+    "expected_doc": "contract_acme_cloud.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "45 days"
+    ]
+  },
+  {
+    "id": "Q12",
+    "category": "semantic",
+    "question": "What penalty applies if we walk away from the cloud provider before the term ends?",
+    "expected_doc": "contract_acme_cloud.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "10%"
+    ]
+  },
+  {
+    "id": "Q13",
+    "category": "semantic",
+    "question": "How fast must unauthorized break-ins or cyber attacks be reported to leadership?",
+    "expected_doc": "contract_orion_security_scanned.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "2 hours"
+    ]
+  },
+  {
+    "id": "Q14",
+    "category": "semantic",
+    "question": "Which government division struggled the most to spend its allocated money and why?",
+    "expected_doc": "report_fy26_capital_expenditure.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "Rural Transport",
+      "57.0%"
+    ]
+  },
+  {
+    "id": "Q15",
+    "category": "semantic",
+    "question": "How quickly must a repair crew arrive on site if the building air conditioning breaks down?",
+    "expected_doc": "contract_vertex_facilities.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "4 hours"
+    ]
+  },
+  {
+    "id": "Q16",
+    "category": "semantic",
+    "question": "What compensation do we get if cloud servers go down below the promised reliability level?",
+    "expected_doc": "contract_acme_cloud.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "15%",
+      "99.9%"
+    ]
+  },
+  {
+    "id": "Q17",
+    "category": "semantic",
+    "question": "What steps were suggested to prevent end-of-year spending rush in public capital projects?",
+    "expected_doc": "report_fy26_capital_expenditure.pdf",
+    "expected_page": 3,
+    "expected_keywords": [
+      "milestone-based",
+      "quarterly"
+    ]
+  },
+  {
+    "id": "Q18",
+    "category": "semantic",
+    "question": "How much did investing in AI paperwork automation cut down manual invoice review effort?",
+    "expected_doc": "report_annual_finops_2026.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "42%"
+    ]
+  },
+  {
+    "id": "Q19",
+    "category": "semantic",
+    "question": "How long do secrecy obligations remain active after the cloud agreement ends?",
+    "expected_doc": "contract_acme_cloud.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "5 years"
+    ]
+  },
+  {
+    "id": "Q20",
+    "category": "semantic",
+    "question": "What is the minimum liability insurance coverage required from the building maintenance contractor?",
+    "expected_doc": "contract_vertex_facilities.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "2,000,000"
+    ]
+  },
+  {
+    "id": "Q21",
+    "category": "semantic",
+    "question": "Who needs to sign off before buying expensive spare parts for building cooling equipment?",
+    "expected_doc": "contract_vertex_facilities.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "3,000",
+      "Facility Operations Director"
+    ]
+  },
+  {
+    "id": "Q22",
+    "category": "semantic",
+    "question": "What format must our archived files be returned in after ending the cloud contract?",
+    "expected_doc": "contract_acme_cloud.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "JSON",
+      "Parquet",
+      "14"
+    ]
+  },
+  {
+    "id": "Q23",
+    "category": "semantic",
+    "question": "How many days does the security vendor have to hand over surveillance footage after exit?",
+    "expected_doc": "contract_orion_security_scanned.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "5 business days"
+    ]
+  },
+  {
+    "id": "Q24",
+    "category": "semantic",
+    "question": "What major business threats did Meridian highlight regarding currencies and suppliers?",
+    "expected_doc": "report_annual_finops_2026.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "vendor concentration",
+      "foreign exchange"
+    ]
+  },
+  {
+    "id": "Q25",
+    "category": "semantic",
+    "question": "Did external reviewers discover any serious flaws in Meridian financial controls?",
+    "expected_doc": "report_annual_finops_2026.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "zero material audit weaknesses"
+    ]
+  },
+  {
+    "id": "Q26",
+    "category": "hybrid",
+    "question": "How many days notice is required to cancel the Orion Guard Corp security contract?",
+    "expected_doc": "contract_orion_security_scanned.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "60 days"
+    ]
+  },
+  {
+    "id": "Q27",
+    "category": "hybrid",
+    "question": "Does the Vertex Facilities agreement renew automatically at the end of its term?",
+    "expected_doc": "contract_vertex_facilities.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "not auto-renew"
+    ]
+  },
+  {
+    "id": "Q28",
+    "category": "hybrid",
+    "question": "What is the maximum annual price increase allowed when renewing Acme Cloud Systems?",
+    "expected_doc": "contract_acme_cloud.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "4%"
+    ]
+  },
+  {
+    "id": "Q29",
+    "category": "hybrid",
+    "question": "What payment window applies to Vertex Facilities Ltd quarterly bills?",
+    "expected_doc": "contract_vertex_facilities.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "Net 45"
+    ]
+  },
+  {
+    "id": "Q30",
+    "category": "hybrid",
+    "question": "How often can we run penetration testing audits under the Orion Guard agreement?",
+    "expected_doc": "contract_orion_security_scanned.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "semi-annual",
+      "10 business days"
+    ]
+  },
+  {
+    "id": "Q31",
+    "category": "hybrid",
+    "question": "Which two cities are covered by Vertex Facilities HVAC maintenance?",
+    "expected_doc": "contract_vertex_facilities.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "Gurgaon",
+      "Chennai"
+    ]
+  },
+  {
+    "id": "Q32",
+    "category": "hybrid",
+    "question": "How much did Zenith Office Logistics charge for climate controlled storage?",
+    "expected_doc": "invoice_zenith_2026_311_scanned.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "3,750"
+    ]
+  },
+  {
+    "id": "Q33",
+    "category": "hybrid",
+    "question": "What was Meridian Enterprise operating margin and net income in FY2026?",
+    "expected_doc": "report_annual_finops_2026.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "21.4%",
+      "24,800,000"
+    ]
+  },
+  {
+    "id": "Q34",
+    "category": "hybrid",
+    "question": "What percentage threshold triggers a lagging project alert in the capital expenditure recommendations?",
+    "expected_doc": "report_fy26_capital_expenditure.pdf",
+    "expected_page": 3,
+    "expected_keywords": [
+      "15%"
+    ]
+  },
+  {
+    "id": "Q35",
+    "category": "hybrid",
+    "question": "What was the IT & Digital department capital budget and actual expenditure?",
+    "expected_doc": "report_fy26_capital_expenditure.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "6,000,000",
+      "5,100,000"
+    ]
+  },
+  {
+    "id": "Q36",
+    "category": "hybrid",
+    "question": "Within how many hours must Orion Guard submit a root-cause report after an incident?",
+    "expected_doc": "contract_orion_security_scanned.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "48 hours"
+    ]
+  },
+  {
+    "id": "Q37",
+    "category": "hybrid",
+    "question": "How much did Vertex Facilities bill for Quarterly HVAC Chiller Overhaul on INV-2026-209?",
+    "expected_doc": "invoice_vertex_2026_209.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "12,400"
+    ]
+  },
+  {
+    "id": "Q38",
+    "category": "hybrid",
+    "question": "What was the overall capital budget utilisation rate across all departments in FY2025-26?",
+    "expected_doc": "report_fy26_capital_expenditure.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "82.5%"
+    ]
+  },
+  {
+    "id": "Q39",
+    "category": "hybrid",
+    "question": "Where must Acme Cloud Systems store client documents and embeddings?",
+    "expected_doc": "contract_acme_cloud.pdf",
+    "expected_page": 2,
+    "expected_keywords": [
+      "Indian",
+      "US"
+    ]
+  },
+  {
+    "id": "Q40",
+    "category": "hybrid",
+    "question": "How much did Meridian Enterprise spend on cloud infrastructure and GenAI document automation?",
+    "expected_doc": "report_annual_finops_2026.pdf",
+    "expected_page": 1,
+    "expected_keywords": [
+      "11,200,000"
+    ]
+  }
+]
