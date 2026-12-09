@@ -8,6 +8,7 @@ Run with:
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
 import pandas as pd
@@ -28,6 +29,14 @@ from src.qa import answer_question
 from src.search import HybridSearchEngine
 
 load_dotenv(PROJECT_ROOT / ".env", override=True)
+
+# On Streamlit Community Cloud, bridge st.secrets into environment variables if present
+try:
+    for _key in ("GEMINI_API_KEY", "OPENAI_API_KEY", "WEBHOOK_URL"):
+        if _key in st.secrets and not os.getenv(_key):
+            os.environ[_key] = str(st.secrets[_key])
+except Exception:
+    pass
 
 SAMPLE_DIR = PROJECT_ROOT / "data" / "sample_docs"
 UPLOAD_DIR = PROJECT_ROOT / "data" / "uploads"

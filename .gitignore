@@ -6,7 +6,6 @@ WALKTHROUGH.md
 data/doculens.db
 data/*.embeddings.npz
 data/uploads/
-data/eval_results.json
 .pytest_cache/
 .venv/
 venv/
