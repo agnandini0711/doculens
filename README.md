@@ -1,5 +1,7 @@
 # DocuLens — Enterprise Document Intelligence & AI Evaluation System
 
+**Live Demo:** [https://doculens-eyvm7b4t6ke7ehjsvgndge.streamlit.app/](https://doculens-eyvm7b4t6ke7ehjsvgndge.streamlit.app/)
+
 An end-to-end, plain-Python **Document Intelligence, Hybrid Search, Cited Q&A, Automated Workflow & AI Evaluation** platform built for mixed enterprise PDFs (**Contracts, Invoices, and Financial Reports** — including **scanned image-only PDFs**).
 
 ---
